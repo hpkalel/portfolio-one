@@ -2,6 +2,7 @@ import { useRef } from "react"
 import { ChevronLeft, ChevronRight, ExternalLink } from 'lucide-react'
 import { FaGithub } from 'react-icons/fa'
 import project1 from '../assets/project1.png'
+import project2 from '../assets/project2.png'
 
 function Projects() {
     const scrollRef = useRef(null)
@@ -12,42 +13,48 @@ function Projects() {
             image: project1,
             title: '30 Portfolio Website',
             desc: 'Lorem ipsum dolor sit amet consectetur adipisicing elit.',
-            tags: ['React Js', 'Tailwind CSS', 'Framer Motion']
+            tags: ['React Js', 'Tailwind CSS', 'Framer Motion'],
+            demo: 'https://hpaulin.vercel.app'
         },
         {
             id: 2,
-            image: project1,
-            title: '30 Portfolio Website',
+            image: project2,
+            title: 'Geometry',
             desc: 'Lorem ipsum dolor sit amet consectetur adipisicing elit.',
-            tags: ['React Js', 'Tailwind CSS', 'Framer Motion']
+            tags: ['React Js', 'Tailwind CSS', 'Framer Motion'],
+            demo: 'https://geometry-apc.vercel.app'
         },
         {
             id: 3,
             image: project1,
             title: '30 Portfolio Website',
             desc: 'Lorem ipsum dolor sit amet consectetur adipisicing elit.',
-            tags: ['React Js', 'Tailwind CSS', 'Framer Motion']
+            tags: ['React Js', 'Tailwind CSS', 'Framer Motion'],
+            demo: 'https://hpaulin.vercel.app'
         },
         {
             id: 4,
             image: project1,
             title: '30 Portfolio Website',
             desc: 'Lorem ipsum dolor sit amet consectetur adipisicing elit.',
-            tags: ['React Js', 'Tailwind CSS', 'Framer Motion']
+            tags: ['React Js', 'Tailwind CSS', 'Framer Motion'],
+            demo: 'https://hpaulin.vercel.app'
         },
         {
             id: 5,
             image: project1,
             title: '30 Portfolio Website',
             desc: 'Lorem ipsum dolor sit amet consectetur adipisicing elit.',
-            tags: ['React Js', 'Tailwind CSS', 'Framer Motion']
+            tags: ['React Js', 'Tailwind CSS', 'Framer Motion'],
+            demo: 'https://hpaulin.vercel.app'
         },
         {
             id: 6,
             image: project1,
             title: '30 Portfolio Website',
             desc: 'Lorem ipsum dolor sit amet consectetur adipisicing elit.',
-            tags: ['React Js', 'Tailwind CSS', 'Framer Motion']
+            tags: ['React Js', 'Tailwind CSS', 'Framer Motion'],
+            demo: 'https://hpaulin.vercel.app'
         }
     ]
 
@@ -182,9 +189,9 @@ function Projects() {
                                                 <FaGithub size={14}/> Code
                                             </a>
                                             <a 
-                                            href="#"
+                                            href={project.demo}
                                             target="_blank"
-                                            rel="noopener noreferrer"
+                                            // rel="noopener noreferrer"
                                             className="inline-flex items-center gap-1.5
                                             text-xs font-medium transition-colors duration-300 
                                             dark:text-gray-400 text-gray-600 dark:hover:text-white
